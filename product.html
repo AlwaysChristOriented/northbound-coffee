@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coffee · Northbound</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="strip">Free shipping on orders over $40 · Roasted every Tuesday</div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1 L23 24 L13 18 L3 24Z" fill="#ff5b3a"/></svg>Northbound</a>
+    <nav><a href="index.html#shop" aria-current="page">Shop</a><a href="index.html#about">About</a><a class="cartlink" href="cart.html">Cart <b id="cartCount">0</b></a></nav>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap pd" id="pd">
+    <div class="pic" id="pPic"></div>
+    <div>
+      <a href="index.html#shop" class="muted" style="font-weight:700">← All coffee</a>
+      <h1 id="pName" style="margin-top:14px"></h1>
+      <div class="muted" id="pOrigin" style="font-weight:700"></div>
+      <div class="price" id="pPrice"></div>
+      <p id="pDesc"></p>
+      <p><b>Tasting notes:</b> <span id="pNotes"></span></p>
+
+      <div class="opts">
+        <div><div class="lab">Size</div><div class="seg" id="sizes"></div></div>
+        <div><div class="lab">Grind</div><div class="seg" id="grinds"></div></div>
+      </div>
+      <div class="buy">
+        <div class="qty"><button type="button" id="minus" aria-label="One less">−</button><span id="q">1</span><button type="button" id="plus" aria-label="One more">+</button></div>
+        <button class="btn hot" type="button" id="add">Add to cart</button>
+        <a class="btn ghost" href="cart.html">View cart</a>
+      </div>
+      <p class="added" id="added" role="status"></p>
+
+      <div class="profile" id="pProfile"></div>
+      <div class="facts" id="pFacts"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="background:var(--soft)">
+  <div class="wrap">
+    <h2>You might also like</h2>
+    <div class="grid" id="more" style="margin-top:20px"></div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div><a class="logo" href="index.html">Northbound</a><p style="margin-top:12px">Coffee roasters. Café and roastery open daily, 7 AM – 3 PM.</p><p class="note">Northbound Coffee is a fictional store created as a website portfolio demo. Products and prices are samples, and no payment is taken.</p></div>
+    <div><a href="index.html#shop">Shop</a><a href="index.html#about">About</a><a href="cart.html">Cart</a></div>
+    <div><span>hello@northbound.example</span><br><span>(555) 014-5150</span></div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northbound Coffee Roasters</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="strip">Free shipping on orders over $40 · Roasted every Tuesday</div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1 L23 24 L13 18 L3 24Z" fill="#ff5b3a"/></svg>Northbound</a>
+    <nav><a href="index.html#shop" aria-current="page">Shop</a><a href="index.html#about">About</a><a class="cartlink" href="cart.html">Cart <b id="cartCount">0</b></a></nav>
+  </div>
+</header>
+
+<section class="hero band">
+  <div class="wrap">
+    <div>
+      <h1>Small-batch coffee, roasted to order</h1>
+      <p>Single origins and blends from farms we buy from directly. Roasted on Tuesday, at your door by Friday.</p>
+      <a class="btn hot" href="#shop">Shop coffee</a>
+    </div>
+    <div class="art" id="heroArt"></div>
+  </div>
+</section>
+
+<section class="band" id="shop">
+  <div class="wrap">
+    <div class="bar">
+      <div>
+        <h2 style="margin-bottom:12px">All coffee</h2>
+        <div class="chips" id="roasts" role="group" aria-label="Roast level">
+          <button type="button" data-r="all" aria-pressed="true">All</button>
+          <button type="button" data-r="light" aria-pressed="false">Light</button>
+          <button type="button" data-r="medium" aria-pressed="false">Medium</button>
+          <button type="button" data-r="dark" aria-pressed="false">Dark</button>
+        </div>
+      </div>
+      <label style="min-width:200px">Sort by
+        <select id="sort"><option value="feat">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option><option value="roast">Lightest first</option></select>
+      </label>
+    </div>
+    <div class="grid" id="products"></div>
+    <p class="note" style="margin-top:20px">Prices are for 12 oz bags.</p>
+  </div>
+</section>
+
+<section class="band" id="about" style="background:var(--soft)">
+  <div class="wrap">
+    <h2>How we roast</h2>
+    <div class="values" style="margin-top:24px">
+      <div><b>Weekly</b>We roast once a week in small batches, so nothing sits on a shelf.</div>
+      <div><b>Direct</b>We buy from the same farms each harvest and visit them in person.</div>
+      <div><b>3 days</b>From our roaster to your door, with tracking on every order.</div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div><a class="logo" href="index.html">Northbound</a><p style="margin-top:12px">Coffee roasters. Café and roastery open daily, 7 AM – 3 PM.</p><p class="note">Northbound Coffee is a fictional store created as a website portfolio demo. Products and prices are samples, and no payment is taken.</p></div>
+    <div><a href="index.html#shop">Shop</a><a href="index.html#about">About</a><a href="cart.html">Cart</a></div>
+    <div><span>hello@northbound.example</span><br><span>(555) 014-5150</span></div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

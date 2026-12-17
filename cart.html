@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cart · Northbound</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="strip">Free shipping on orders over $40 · Roasted every Tuesday</div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 1 L23 24 L13 18 L3 24Z" fill="#ff5b3a"/></svg>Northbound</a>
+    <nav><a href="index.html#shop">Shop</a><a href="index.html#about">About</a><a class="cartlink" href="cart.html" aria-current="page">Cart <b id="cartCount">0</b></a></nav>
+  </div>
+</header>
+
+<section class="band" id="cartView">
+  <div class="wrap">
+    <h1>Your cart</h1>
+    <div class="cart">
+      <div id="items"></div>
+      <div class="box">
+        <div class="tot">
+          <div><span>Subtotal</span><span id="sub"></span></div>
+          <div><span>Shipping</span><span id="ship"></span></div>
+          <div class="ship muted" id="shipNote" style="display:block;font-size:14px"></div>
+          <div class="grand"><span>Total</span><span id="grand"></span></div>
+        </div>
+        <form id="checkout" novalidate>
+          <h3>Shipping details</h3>
+          <div class="fields">
+            <label>First name<input id="coFirst" autocomplete="given-name" required></label>
+            <label>Last name<input id="coLast" autocomplete="family-name" required></label>
+            <label class="full">Email<input id="coEmail" type="email" autocomplete="email" required></label>
+            <label class="full">Street address<input id="coAddr" autocomplete="street-address" required></label>
+            <label>City<input id="coCity" autocomplete="address-level2" required></label>
+            <label>ZIP code<input id="coZip" autocomplete="postal-code" inputmode="numeric" required></label>
+          </div>
+          <p class="err" id="coErr" role="alert" style="margin-top:10px"></p>
+          <button class="btn hot" type="submit" style="width:100%">Place order</button>
+          <p class="note" style="margin:10px 0 0">Demo store: placing an order takes no payment.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="done" hidden>
+  <div class="wrap" style="text-align:center">
+    <h1>Order confirmed</h1>
+    <p style="margin-inline:auto;font:800 28px/1 var(--display)" id="okNum"></p>
+    <p id="okText" style="margin-inline:auto"></p>
+    <a class="btn" href="index.html#shop">Keep shopping</a>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div><a class="logo" href="index.html">Northbound</a><p style="margin-top:12px">Coffee roasters. Café and roastery open daily, 7 AM – 3 PM.</p><p class="note">Northbound Coffee is a fictional store created as a website portfolio demo. Products and prices are samples, and no payment is taken.</p></div>
+    <div><a href="index.html#shop">Shop</a><a href="index.html#about">About</a><a href="cart.html">Cart</a></div>
+    <div><span>hello@northbound.example</span><br><span>(555) 014-5150</span></div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
